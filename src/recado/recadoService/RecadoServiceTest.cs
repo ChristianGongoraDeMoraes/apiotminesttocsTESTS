@@ -102,4 +102,28 @@ public class RecadoServiceTest
         Assert.Equal(recado.Lido, result.Lido);
         Assert.Equal(recado.Data, result.Data);
     }
+
+    [Fact]
+    public async Task RecadoRepositorySaveTest()
+    {
+        // Arrange
+        var recado = _fixture.Create<Recado>();
+        var recadoReq = recado.ToSaveRecadoRequestDto();
+
+        _recadoRepositoryMock.Setup(repo => repo.save(It.IsAny<Recado>())).ReturnsAsync(recado);
+
+        _recadoService = new RecadoService(_recadoRepositoryMock.Object);
+
+        // Act
+        var result = await _recadoService.save(recadoReq);
+
+        // Assert
+        Assert.Equal(recado.Texto, result.Texto);
+        Assert.Equal(recado.Sender, result.Sender);
+        Assert.Equal(recado.SenderId, result.SenderId);
+        Assert.Equal(recado.Receiver, result.Receiver);
+        Assert.Equal(recado.ReceiverId, result.ReceiverId);
+        Assert.Equal(recado.Lido, result.Lido);
+        Assert.Equal(recado.Data, result.Data);
+    }
 }

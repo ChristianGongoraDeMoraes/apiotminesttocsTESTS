@@ -250,3 +250,4 @@ C:\Users\chris\Desktop\apiOtMiNestToCs\MyApp.Tests\obj\Debug\net9.0\refint\MyApp
 C:\Users\chris\Desktop\apiOtMiNestToCs\MyApp.Tests\obj\Debug\net9.0\MyApp.Tests.pdb
 C:\Users\chris\Desktop\apiOtMiNestToCs\MyApp.Tests\obj\Debug\net9.0\MyApp.Tests.genruntimeconfig.cache
 C:\Users\chris\Desktop\apiOtMiNestToCs\MyApp.Tests\obj\Debug\net9.0\ref\MyApp.Tests.dll
+C:\Users\chris\Desktop\apiOtMiNestToCs\MyApp.Tests\obj\Debug\net9.0\MyApp.Tests.sourcelink.json
